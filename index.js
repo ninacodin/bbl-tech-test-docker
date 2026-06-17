@@ -104,8 +104,9 @@ app.put('/users/:id', async (req, res) => {
     }
   });
 
-
   app.listen(port, async () => {
     await initMySQL()
     console.log(`Server running at http://localhost:${port}/`)
   })
+
+  res.json({ message: "Hello from Main Branch! (Universe A)" });
